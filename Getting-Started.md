@@ -35,7 +35,7 @@ namespace MVCDemo.Controllers
         public ActionResult Index()
         {
             API whmcs = new API(username, password, accessKey, whmcsUrl);
-            int ClientID = whmcs.ValidateLogin("SomeUserEmail", "PlainTextPassword");
+            int ClientID = whmcs.ValidateLogin("SomeUserEmail", "PlainTextPassword").ClientID;
             ViewBag.ClientDetails = whmcs.GetClientsDetails(ClientID);
             ViewBag.Transactions = whmcs.GetTransactions(ClientID: ClientID);
             return View();
