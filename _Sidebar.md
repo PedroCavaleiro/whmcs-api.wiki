@@ -2,4 +2,4 @@
 [[Getting Started]]
 
 # Advanced Usage
-[[Advanced Usage]]
+[[[Advanced Usage] Supported Actions]]
