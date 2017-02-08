@@ -17,3 +17,5 @@
 [[DomainWhoIs()]]
 
 [[GetClientsDetails()]]
+
+[[GetClientsProducts()]]
