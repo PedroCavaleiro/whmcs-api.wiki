@@ -9,13 +9,14 @@ Jump to the [full example](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoI
 
 ## Function Overview
 
-Prototype: `public DomainWhoIs DomainWhoIs(string Domain)`
+**Prototype**: `public DomainWhoIs DomainWhoIs(string Domain)`
 
-Input: Domain to be checked
+**Input**:
+* Domain: The domain to be checked (required)
 
-Output: DomainWhoIs model witch contains the API Call Result, Status (available or unavailable) and WhoIs
+**Output**: DomainWhoIs model witch contains the API Call Result, Status (available or unavailable) and WhoIs
 
-Exception: "An API Error has Ocurred" witch contains an inner exception with further explanation of the error
+**Exception**: "An API Error has Ocurred" witch contains an inner exception with further explanation of the error
 
 ***
 
