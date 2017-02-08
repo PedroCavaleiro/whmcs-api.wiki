@@ -23,3 +23,17 @@ Prototype: `public GetClientsProducts.GetClientsProducts GetClientsProducts(int 
 * Username: The specific username to obtain the details for (optional)
 
 **Output**: GetClientsProducts Model
+
+***
+
+## Function Details
+
+To call it just use `GetClientProducts.GetClientsProducts cp = _api.GetClientsProducts(ClientID: 1);`
+
+This call to the function will ignore all arguments except ClientID
+
+The GetClientsProducts model is inside it's own namespace ([more info](https://github.com/hitmanpt/whmcs-api/wiki/Models-and-Enums#models))
+
+View all details about [[GetClientsProducts Model]]
+
+WHMCS API Reference: https://developers.whmcs.com/api-reference/getclientsdetails/
