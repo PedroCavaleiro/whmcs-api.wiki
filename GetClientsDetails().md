@@ -23,3 +23,17 @@ _**Input Note: ClientID or ClientEmail required**_
 **Exception**: "An API Error has Ocurred" witch contains an inner exception with further explanation of the error
 
 ***
+
+## Function Details
+
+To call it just use `GetClientsDetails.GetClientsDetails clientDetails = _api.GetClientsDetails(1, Stats: true);`
+
+The GetClientDetails model is inside it's own namespace ([more info](https://github.com/hitmanpt/whmcs-api/wiki/Models-and-Enums#models))
+
+The result will be stored in clientInfo variable with the result of the call (it should allways be success) with all the info of the client
+
+[[GetClientsDetails Model]]
+
+WHMCS API Reference: https://developers.whmcs.com/api-reference/getclientsdetails/
+
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
