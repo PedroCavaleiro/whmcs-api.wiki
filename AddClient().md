@@ -6,6 +6,8 @@ Jump to the [full example](https://github.com/hitmanpt/whmcs-api/wiki/AddClient(
 
 ***
 
+## Function Overview
+
 Function Prototype: `public int AddClient(AddClient clientInfo)`
 
 Input: AddClient Model
