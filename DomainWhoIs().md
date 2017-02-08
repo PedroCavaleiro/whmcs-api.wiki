@@ -4,8 +4,6 @@ If needed check the [Getting Started](https://github.com/hitmanpt/whmcs-api/wiki
 
 Jump to the [full example](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoIs()#full-example)
 
-This function does not have a lot to explain.
-
 To call it just use `DomainWhoIs dwhi = _api.DomainWhoIs("example.com");`
 
 The DomainWhoIs model does not have it's own namespace!
