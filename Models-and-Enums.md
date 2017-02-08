@@ -25,3 +25,5 @@ To properly convert one of these enums to a string you must use the `EnumUtil.Ge
 Usage example `string enumstring = EnumUtil.GetString(APIEnums.AddClient.Firstname);
 
 This not only ensures that you know all the possible parameters but also there's no typo when building the NameValueCollection
+
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
