@@ -15,6 +15,7 @@ Downloading from our [releases](https://github.com/hitmanpt/whmcs-api/releases) 
 
 ### WHMCS Related Note
 If you do not have an WHMCS ACCESSKEY this is what you need to do
+
 1. Go to your whmcs root folder
 2. Find and open the file configuration.php
 3. Add the line `$api_access_key = "abc123";`
