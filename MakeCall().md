@@ -11,7 +11,7 @@ Create a `NameValueCollection` and when initializing set the action (it's not ne
 NameValueCollection params = new NameValueCollection()
 {
   { "action", "SomeApiAction" }
-}
+};
 ```
 Add the rest of the necessary parameters
 
