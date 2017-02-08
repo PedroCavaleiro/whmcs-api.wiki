@@ -4,6 +4,21 @@ If needed check the [Getting Started](https://github.com/hitmanpt/whmcs-api/wiki
 
 Jump to the [full example](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoIs()#full-example)
 
+
+***
+
+## Function Overview
+
+Prototype: `public DomainWhoIs DomainWhoIs(string Domain)`
+
+Input: Domain to be checked
+
+Output: DomainWhoIs model witch contains the API Call Result, Status (available or unavailable) and WhoIs
+
+***
+
+## Function Details
+
 To call it just use `DomainWhoIs dwhi = _api.DomainWhoIs("example.com");`
 
 The DomainWhoIs model does not have it's own namespace!
