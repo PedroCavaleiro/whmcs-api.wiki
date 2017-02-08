@@ -3,3 +3,38 @@ And the `API()` class initialized as `_api`<br />
 If needed check the [Getting Started](https://github.com/hitmanpt/whmcs-api/wiki/Getting-Started#basic-usage) page
 
 Jump to the [full example](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoIs()#full-example)
+
+This function does not have a lot to explain.
+
+To call it just use `DomainWhoIs dwhi = _api.DomainWhoIs("example.com");`
+
+The DomainWhoIs model does not have it's own namespace!
+
+The result will be stored in dwhi variable with the result of the call (it should allways be success) the domain status and whois
+
+The status `dwhi.Status` it's the registration status: available or unavailable
+
+The whois `dwhi.WhoIs` is only returned if the domain is unavailable. The whois may or may not be an json string (when I tested it wasn't therefore there is no model built for it.
+
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
+
+***
+
+### Full example
+
+```
+using WHMCS_API;
+
+namespace YourApp
+{
+  class YourClass
+  {
+    public void YourFunction()
+    {
+       API _api = new API("username", "password", "accesskey", "url");
+       DomainWhoIs dwhi = _api.DomainWhoIs("example.com");
+       Console.WriteLine("Domain Status: {0}", dwhi.Status);
+    }
+  }
+}
+```
