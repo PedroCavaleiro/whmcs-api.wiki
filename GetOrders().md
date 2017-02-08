@@ -37,3 +37,28 @@ View all details about [[GetOrders Model]]
 WHMCS API Reference: https://developers.whmcs.com/api-reference/getorders/
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
+
+***
+
+## Full example
+
+```
+using WHMCS_API;
+
+namespace YourApp
+{
+  class YourClass
+  {
+    public void YourFunction()
+    {
+       API _api = new API("username", "password", "accesskey", "url");
+       GetOrders.GetOrders orders = _api.GetOrders(OrderID: 1);
+       Console.WriteLine("There are {0} items in this order", orders.Orders.Order.FirstOrDefault().LineItems.LineItems.Count());
+       foreach(GetOrders.Lineitem item in orders.Orders.Order.FirstOrDefault().LineItems.LineItem)
+       {
+         Console.WriteLine("Item Name: {0}", item.Product);
+       }
+    }
+  }
+}
+```
