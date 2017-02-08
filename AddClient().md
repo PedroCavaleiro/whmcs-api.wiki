@@ -18,6 +18,8 @@ Exception: "An API Error has Ocurred" witch contains an inner exception with fur
 
 ***
 
+## Function Details
+
 The add client is one of the functions that does not use all the parameters in the function call but reads a model and generates the NameValueCollection needed to make the call to the API
 
 Create a new variable of type AddClient `AddClient clientInfo = new AddClient();`<br />
