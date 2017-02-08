@@ -2,7 +2,10 @@ Through this explanation we assume that you have `using WHMCS_API;` on the begin
 And the `API()` class initialized as `_api`<br />
 If needed check the [Getting Started](https://github.com/hitmanpt/whmcs-api/wiki/Getting-Started#basic-usage) page
 
-Jump to the [full example](#full-example)
+### Contents
+* [Function Overview](#function-overview)
+* [Function Details](#function-details)
+* [Full Example](#full-example)
 
 ***
 
