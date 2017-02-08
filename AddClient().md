@@ -10,7 +10,7 @@ Jump to the [full example](#full-example)
 
 Function Prototype: `public int AddClient(AddClient clientInfo)`
 
-Input: AddClient Model [more details](https://github.com/hitmanpt/whmcs-api/wiki/AddClient()#function-details)
+Input: AddClient Model
 
 Output: Newly created client id
 
@@ -36,6 +36,8 @@ After having this Model created it's time to create the user for that we call th
 
 The function returns the newly created user ID. In case of error you'll get an exception with the following message `An API Error Ocurred`<br />
 You can read the error message by getting the inner exception message `ex.InnerException.Message`
+
+View all details about [[AddClient Model]]
 
 WHMCS API Reference: https://developers.whmcs.com/api-reference/addclient/
 
