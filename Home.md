@@ -1,5 +1,7 @@
 Welcome to the whmcs-api wiki!
 
+**The documentation is still under construction**
+
 This wiki contains some basic ways to implement the API but also covers some more advanced ways
 It also will explain how can you contribute for the development of this project
 All of the supported functions will be explained on this Wiki
