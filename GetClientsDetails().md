@@ -40,3 +40,24 @@ WHMCS API Reference: https://developers.whmcs.com/api-reference/getclientsdetail
 ***
 
 ## Full example
+```
+using WHMCS_API;
+
+namespace YourApp
+{
+  class YourClass
+  {
+    public void YourFunction()
+    {
+       API _api = new API("username", "password", "accesskey", "url");
+       try
+       {
+          GetClientsDetails.GetClientsDetails clientInfo = _api.ClientsDetails(1);
+          Console.WriteLine("Firstname: {0} Email: {1}", clientInfo.Firstname, clientInfo.Email);
+       }
+       catch (Exception ex)
+          Console.WriteLine("API Error: {0}", ex.InnerException.Message);
+    }
+  }
+}
+```
