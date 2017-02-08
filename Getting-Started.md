@@ -1,5 +1,10 @@
-### Installation
-1. Just download the WHMCS API.dll
+# Installation
+### Using NuGet
+[NuGet](https://www.nuget.org/packages/WHMCS_API/0.4.3) Packet Manager Console on VisualStudio `Install-Package WHMCS_API`<br />
+All dependencies will be installed
+
+### Using Release Files
+1. Just download the WHMCS API.dll<br />
 Check the [releases](https://github.com/hitmanpt/whmcs-api/releases) on the project page to get the latest version
 2. Add it as a reference to your project
 3. Install the Json.NET from Newtonsoft<br />
