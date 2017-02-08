@@ -1,5 +1,6 @@
 ## Model Overview
 Namespace: `WHMCS_API.GetClientsDetails`
+
 Classes:
 * [GetClientsDetails](#getclientsdetails-class)
 * [Client](#client-class)
