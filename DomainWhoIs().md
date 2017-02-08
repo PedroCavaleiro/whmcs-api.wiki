@@ -32,6 +32,8 @@ The status `dwhi.Status` it's the registration status: available or unavailable
 
 The whois `dwhi.WhoIs` is only returned if the domain is unavailable. The whois may or may not be an json string (when I tested it wasn't therefore there is no model built for it.
 
+View all details about [[GetClientsDetails Model]]
+
 WHMCS API Reference: https://developers.whmcs.com/api-reference/domainwhois/
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
