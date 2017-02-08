@@ -73,7 +73,7 @@ Classes:
 ***
 
 ## Customfields Class
-* CustomField (type: IList<Customfield>)
+* CustomField (type: IList<<Customfield>)
 
 ***
 
