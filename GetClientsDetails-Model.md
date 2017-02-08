@@ -2,7 +2,7 @@
 Namespace: `WHMCS_API.GetClientsDetails`
 Classes:
 * GetClientsDetails
-* Client
+* [Client](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsDetails-Model#client-class)
 * Stats
 
 ***
