@@ -1,9 +1,9 @@
 ## Model Overview
 Namespace: `WHMCS_API.GetClientsDetails`
 Classes:
-* [GetClientsDetails](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsDetails-Model#getclientsdetails-class)
-* [Client](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsDetails-Model#client-class)
-* [Stats](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsDetails-Model#stats)
+* [GetClientsDetails](#getclientsdetails-class)
+* [Client](#client-class)
+* [Stats](#stats)
 
 ***
 
