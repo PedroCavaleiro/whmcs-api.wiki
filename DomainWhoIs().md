@@ -16,7 +16,7 @@ If needed check the [Getting Started](https://github.com/hitmanpt/whmcs-api/wiki
 **Input**:
 * Domain: The domain to be checked (required)
 
-**Output**: DomainWhoIs model witch contains the API Call Result, Status (available or unavailable) and WhoIs
+**Output**: `DomainWhoIs` Model
 
 **Exception**: "An API Error has Ocurred" witch contains an inner exception with further explanation of the error
 
