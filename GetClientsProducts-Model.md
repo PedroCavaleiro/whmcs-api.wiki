@@ -5,8 +5,8 @@ Classes:
 * [GetClientsProducts](#getclientsproducts-class)
 * [Products](#products-class)
 * [Product](#product-class)
-* [CustomFields](#customfields-class)
-* [CustomField](#customfield-class)
+* [Customfields](#customfields-class)
+* [Customfield](#customfield-class)
 * [Configoptions](#configoptions-class)
 * [Configoption](#configoption-class)
 
@@ -72,12 +72,12 @@ Classes:
 
 ***
 
-## CustomFields Class
-* CustomField (type: CustomField)
+## Customfields Class
+* CustomField (type: IList<Customfield>)
 
 ***
 
-## CustomField Class
+## Customfield Class
 * ID (type: string)
 * Name (type: string)
 * TranslatedName (type: string)
@@ -88,7 +88,7 @@ Classes:
 ## ConfigOptions Class
 * ConfigOption (type: IList<Configoption>)
 
-## ConfigOption Class
+## Configoption Class
 * ID (type: string)
 * Option (type: string)
 * Type (type: string)
