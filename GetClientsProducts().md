@@ -1,0 +1,25 @@
+Through this explanation we assume that you have `using WHMCS_API;` on the begining of the file<br />
+And the `API()` class initialized as `_api`<br />
+If needed check the [Getting Started](https://github.com/hitmanpt/whmcs-api/wiki/Getting-Started#basic-usage) page
+
+### Contents
+* [Function Overview](#function-overview)
+* [Function Details](#function-details)
+* [Full Example](#full-example)
+
+***
+
+## Function Overview
+
+Prototype: `public GetClientsProducts.GetClientsProducts GetClientsProducts(int LimitStart = 0, int LimitNum = 25, int ClientID = -1, int ServiceID = -1, int ProductID = -1, string Domain = "", string Username = "")`
+
+**Input**:
+* LimitStart: The offset for the returned log data (optional [default: 0])
+* LimitNumber: The number of records to return (optional [default: 25])
+* ClientID: The client id to obtain the details for (optional)
+* ServiceID: The specific service id to obtain the details for (optional)
+* ProductID: The specific product id to obtain the details for (optional)
+* Domain: The specific domain to obtain the service details for (optional)
+* Username: The specific username to obtain the details for (optional)
+
+**Output**: GetClientsProducts Model
