@@ -4,7 +4,7 @@ Namespace: `WHMCS_API`
 Classes:
 * [AddClient](#addclient-class)
 
-Needs [Initialization Arguments](#initialization)
+Needs [Initialization Arguments](#initialization-arguments)
 
 ***
 
