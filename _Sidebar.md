@@ -19,3 +19,5 @@
 [[GetClientsDetails()]]
 
 [[GetClientsProducts()]]
+
+[[GetOrders()]]
