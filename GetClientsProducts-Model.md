@@ -6,6 +6,9 @@ Classes:
 * [Products](#products-class)
 * [Product](#product-class)
 * [CustomFields](#customfields-class)
+* [CustomField](#customfield-class)
+* [Configoptions](#configoptions-class)
+* [Configoption](#configoption-class)
 
 ***
 
@@ -65,9 +68,28 @@ Classes:
 * BandwithLimit (type: string)
 * LastUpdate (type: string)
 * CustomFields (type: Customfields)
-* ConfigOptions (type: configoptions)
+* ConfigOptions (type: Configoptions)
 
 ***
 
 ## CustomFields Class
 * CustomField (type: CustomField)
+
+***
+
+## CustomField Class
+* ID (type: string)
+* Name (type: string)
+* TranslatedName (type: string)
+* Value (type: string)
+
+***
+
+## ConfigOptions Class
+* ConfigOption (type: IList<Configoption>)
+
+## ConfigOption Class
+* ID (type: string)
+* Option (type: string)
+* Type (type: string)
+* Value (type: object)
