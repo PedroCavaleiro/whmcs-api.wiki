@@ -15,6 +15,8 @@ Input: Domain to be checked
 
 Output: DomainWhoIs model witch contains the API Call Result, Status (available or unavailable) and WhoIs
 
+Exception: "An API Error has Ocurred" witch contains an inner exception with further explanation of the error
+
 ***
 
 ## Function Details
