@@ -13,3 +13,5 @@
 
 # API Functions
 [[AddClient()]]
+
+[[DomainWhoIs()]]
