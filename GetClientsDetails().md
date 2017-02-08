@@ -20,7 +20,7 @@ Prototype: `public GetClientsDetails.GetClientsDetails GetClientDetails(int Clie
 
 _**Input Note: ClientID or ClientEmail required**_
 
-**Output**: GetClientsDetails Model
+**Output**: `GetClientsDetails` Model
 
 **Exception**: "An API Error has Ocurred" witch contains an inner exception with further explanation of the error
 
