@@ -5,7 +5,7 @@ For example
 NameValueCollection reqData = new NameValueCollection()
 {
   { "action", "whmcs-api-action" }
-}
+};
 ```
 And then perform the call by just using the MakeCall function in the Call Class.<br />
 The return value of the MakeCall function is a JSON string so you will need to deserialize the response<br />
@@ -39,7 +39,7 @@ namespace MVCDemo.Controllers
                { "clientid", clientid.ToString() },
                { "description", "Some description" },
                { "amount", Amount.ToString() }
-           }
+           };
            JObject result = JObject.Parse(_call.MakeCall(reqData));
            ViewBag.NewBalance(result["newbalance"].ToString());
            return View();
