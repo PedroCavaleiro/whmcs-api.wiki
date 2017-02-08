@@ -4,11 +4,11 @@ Namespace: `WHMCS_API`
 Classes:
 * [AddClient](#addclient-class)
 
-Needs [Initialization](#initialization)
+Needs [Initialization Arguments](#initialization)
 
 ***
 
-## Initialization
+## Initialization Arguments
 * Firstname (type: string) (required)
 * Lastname (type: string) (required)
 * Email (type: string) (required)
