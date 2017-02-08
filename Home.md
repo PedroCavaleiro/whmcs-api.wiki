@@ -12,7 +12,7 @@ Currently we support the following functions
 * [Add Client](https://github.com/hitmanpt/whmcs-api/wiki/AddClient%28%29)
 * [Domain WhoIs](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoIs%28%29)
 * [Get Clients Details](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoIs%28%29)
-* Get Clients Products
+* [Get Clients Products](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsProducts%28%29)
 * Get Orders
 * Validate Login
 
