@@ -1,9 +1,9 @@
 # Installation
-### Using NuGet
+## Using NuGet
 [NuGet](https://www.nuget.org/packages/WHMCS_API/0.4.3) Packet Manager Console on VisualStudio `Install-Package WHMCS_API`<br />
 All dependencies will be installed
 
-### Using Release Files
+## Using Release Files
 1. Just download the WHMCS API.dll<br />
 Check the [releases](https://github.com/hitmanpt/whmcs-api/releases) on the project page to get the latest version
 2. Add it as a reference to your project
@@ -13,7 +13,7 @@ Using the [NuGet](https://www.nuget.org/packages/Newtonsoft.Json/) Packet Manage
 Option 2<br />
 Downloading from our [releases](https://github.com/hitmanpt/whmcs-api/releases) page
 
-**WHMCS Related Note**<br />
+### WHMCS Related Note
 If you do not have an WHMCS ACCESSKEY this is what you need to do
 1. Go to your whmcs root folder
 2. Find and open the file configuration.php
@@ -21,7 +21,7 @@ If you do not have an WHMCS ACCESSKEY this is what you need to do
 
 The AccessKey must be a strong string so I recommend using an [Password Generator](http://passwordsgenerator.net/)
 
-### Basic Usage
+# Basic Usage
 The basic usage is pretty straight foward here is an example of an asp.net app
 
 ```
