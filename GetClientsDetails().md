@@ -2,8 +2,7 @@ Through this explanation we assume that you have `using WHMCS_API;` on the begin
 And the `API()` class initialized as `_api`<br />
 If needed check the [Getting Started](https://github.com/hitmanpt/whmcs-api/wiki/Getting-Started#basic-usage) page
 
-Jump to the [full example](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsDetails()#full-example)
-
+Jump to the [full example](#full-example)
 
 ***
 
@@ -37,3 +36,7 @@ View all details about [[GetClientsDetails Model]]
 WHMCS API Reference: https://developers.whmcs.com/api-reference/getclientsdetails/
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
+
+***
+
+## Full example
