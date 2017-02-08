@@ -2,7 +2,7 @@
 Namespace: `WHMCS_API`
 
 Classes:
-* [DomainWhoIs](#getclientsdetails-class)
+* [DomainWhoIs](#domainwhois-class)
 
 ***
 
