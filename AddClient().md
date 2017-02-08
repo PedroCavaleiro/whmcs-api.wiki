@@ -22,6 +22,8 @@ After having this Model created it's time to create the user for that we call th
 The function returns the newly created user ID. In case of error you'll get an exception with the following message `An API Error Ocurred`<br />
 You can read the error message by getting the inner exception message `ex.InnerException.Message`
 
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
+
 ***
 ### Full example
 
@@ -58,3 +60,5 @@ If using your own function but still using the AddClient Model you need to pass 
 For example: `_call.MakeCall(clientInfo.ClientInfo);`
 
 Being `_call` an initialized instance of the class `Call()`
+
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
