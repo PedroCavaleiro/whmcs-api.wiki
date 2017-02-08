@@ -15,3 +15,5 @@
 [[AddClient()]]
 
 [[DomainWhoIs()]]
+
+[[GetClientsDetails()]]
