@@ -26,7 +26,7 @@ Classes:
 ***
 
 ## Products Class
-* Product (type: IList<Product>)
+* Product (type: IList\<Product\>)
 
 ## Product Class
 * ID (type: string)
@@ -73,7 +73,7 @@ Classes:
 ***
 
 ## Customfields Class
-* CustomField (type: IList<<Customfield>)
+* CustomField (type: IList\<Customfield\>)
 
 ***
 
@@ -86,7 +86,7 @@ Classes:
 ***
 
 ## ConfigOptions Class
-* ConfigOption (type: IList<Configoption>)
+* ConfigOption (type: IList\<Configoption\>)
 
 ## Configoption Class
 * ID (type: string)
