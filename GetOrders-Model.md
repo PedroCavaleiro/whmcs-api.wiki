@@ -20,7 +20,7 @@ Classes:
 ***
 
 ## Orders Class
-* Product (type: IList\<Order\>)
+* Order (type: IList\<Order\>)
 
 ## Order Class
 * ID (type: string)
