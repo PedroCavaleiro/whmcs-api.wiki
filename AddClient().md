@@ -10,7 +10,7 @@ Jump to the [full example](https://github.com/hitmanpt/whmcs-api/wiki/AddClient(
 
 Function Prototype: `public int AddClient(AddClient clientInfo)`
 
-Input: AddClient Model
+Input: AddClient Model [details](https://github.com/hitmanpt/whmcs-api/wiki/AddClient()#function-details)
 
 Output: Newly created client id
 
