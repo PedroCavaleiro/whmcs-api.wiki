@@ -36,6 +36,31 @@ The GetClientsProducts model is inside it's own namespace ([more info](https://g
 
 View all details about [[GetClientsProducts Model]]
 
-WHMCS API Reference: https://developers.whmcs.com/api-reference/getclientsdetails/
+WHMCS API Reference: https://developers.whmcs.com/api-reference/getclientsproducts/
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
+
+***
+
+## Full example
+
+```
+using WHMCS_API;
+
+namespace YourApp
+{
+  class YourClass
+  {
+    public void YourFunction()
+    {
+       API _api = new API("username", "password", "accesskey", "url");
+       GetClientsProducts.GetClientsProducts cp = _api.GetClientsProducts(ClientID: 1);      
+       Console.WriteLine("This client has {0} products", cp.NumberReturned);
+       foreach(GetClientsProducts.Product p in cp.Products.Product)
+       {
+         Console.WriteLine("Product name: {0}", p.Name);
+       }
+    }
+  }
+}
+```
