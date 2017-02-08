@@ -1,6 +1,6 @@
 # Installation
 ## Using NuGet
-[NuGet](https://www.nuget.org/packages/WHMCS_API/0.4.3) Packet Manager Console on VisualStudio `Install-Package WHMCS_API`<br />
+[NuGet](https://www.nuget.org/packages/WHMCS_API) Packet Manager Console on VisualStudio `Install-Package WHMCS_API`<br />
 All dependencies will be installed
 
 ## Using Release Files
