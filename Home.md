@@ -14,6 +14,7 @@ Currently we support the following functions
 * [Get Clients Details](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoIs%28%29)
 * [Get Clients Products](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsProducts%28%29)
 * Get Orders
+* Get Transactions
 * Validate Login
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
