@@ -11,6 +11,8 @@ Each Model is named after it's function so it's easier to remember
 
 There are some exceptions for example the AddClient it does not have it's namespace as it's not a model but a way to generate all the fields necessary to generate the NameValueCollection in a easy way (by just passing the values as arguments)
 
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
+
 ***
 # Enums
 There are a lot of enums to help build a custom function using and supported action ([more about this](https://github.com/hitmanpt/whmcs-api/wiki/%5BAdvanced-Usage%5D-Supported-Actions))
