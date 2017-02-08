@@ -9,8 +9,8 @@ It also will explain how can you contribute for the development of this project
 All of the supported functions will be explained on this Wiki
 
 Currently we support the following functions
-* Add Client
-* Domain WhoIs
+* [Add Client](https://github.com/hitmanpt/whmcs-api/wiki/AddClient%28%29)
+* [Domain WhoIs](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoIs%28%29)
 * Get Clients Details
 * Get Clients Products
 * Get Orders
