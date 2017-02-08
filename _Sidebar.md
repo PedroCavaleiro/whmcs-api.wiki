@@ -7,6 +7,6 @@
 [Unsupported Actions](https://github.com/hitmanpt/whmcs-api/wiki/%5BAdvanced-Usage%5D-Unsuported-Actions)
 
 # Wrapper Functions
-[[]]
+[[MakeCall()]]
 
 # Add Functions
