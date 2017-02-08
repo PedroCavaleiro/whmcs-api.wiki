@@ -11,5 +11,5 @@
 # Wrapper Functions
 [[MakeCall()]]
 
-# Add Functions
+# API Functions
 [[AddClient()]]
