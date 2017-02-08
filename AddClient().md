@@ -16,7 +16,7 @@ Function Prototype: `public int AddClient(AddClient clientInfo)`
 
 Input: AddClient Model
 
-Output: Newly created client id
+Output: Newly created client id type: `int`
 
 Exception: "An API Error has Ocurred" witch contains an inner exception with further explanation of the error
 
