@@ -1,5 +1,7 @@
 Through this explanation we assume that you have `using WHMCS_API;` on the begining of the file and the `API()` class initialized as `_api`
 
+Jump to the [full example](https://github.com/hitmanpt/whmcs-api/wiki/AddClient()#full-example)
+
 The add client is one of the functions that does not use all the parameters in the function call but reads a model and generates the NameValueCollection needed to make the call to the API
 
 In order to use this function you need to initialize the `API()` Class that need the following arguments (by this order)
