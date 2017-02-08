@@ -32,7 +32,7 @@ The GetClientDetails model is inside it's own namespace ([more info](https://git
 
 The result will be stored in clientInfo variable with the result of the call (it should allways be success) with all the info of the client
 
-[[GetClientsDetails Model]]
+View all details about [[GetClientsDetails Model]]
 
 WHMCS API Reference: https://developers.whmcs.com/api-reference/getclientsdetails/
 
