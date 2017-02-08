@@ -16,7 +16,7 @@ Needs [Initialization Arguments](#initialization-arguments)
 * City (type: string) (required)
 * State (type: string) (required)
 * PostCode (type: string) (required)
-* CountryCode (type: string) (required): ISO Alhpa-2 Code
+* CountryCode (type: string) (required): ISO Alpha-2 Code
 * PhoneNumber (type: string) (required)
 * Password (type: string) (required): Plain Text
 * NoEmail (type: bool) (required)
