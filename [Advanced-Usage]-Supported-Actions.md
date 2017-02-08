@@ -1,3 +1,5 @@
+**This is highly unrecommended**
+
 Even though the API is ready to use some times there might by a necessity to create your own function<br />
 To perform that you need to initialize the Call class (located in WHMCS_API.Call) with the api login credentials<br />
 You need an NameValueCollection with the action that you're gonna make the call<br />
@@ -6,7 +8,7 @@ For example
 NameValueCollection reqData = new NameValueCollection()
 {
   { "action", EnumUtil.GetString(APIEnums.Actions.ValidateLogin) }
-}
+};
 ```
 All the already implemented actions are available as an Enum in APIEnums.Actions.ValidateLogin but you need to convert them to string as demonstrated above.<br />
 And then perform the call by just using the MakeCall function in the Call Class.<br />
@@ -39,7 +41,7 @@ namespace MVCDemo.Controllers
                { "action", EnumUtil.GetString(APIEnums.Actions.ValidateLogin) },
                { EnumUtil.GetString(APIEnums.ValidateLoginParams.Email), email },
                { EnumUtil.GetString(APIEnums.ValidateLoginParams.Password), password }
-           }
+           };
 
            ValidateLogin.ValidateLogin result = JsonConvert.DeserializeObject<ValidateLogin.ValidateLogin>(_call.MakeCall(data));
            if (result.Result.ToString() == "success")
