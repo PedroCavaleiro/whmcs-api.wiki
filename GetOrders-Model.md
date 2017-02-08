@@ -4,9 +4,9 @@ Namespace: `WHMCS_API.GetOrders`
 Classes:
 * [GetOrders](#GetOrders-class)
 * [Orders](#orders-class)
-* [Product](#product-class)
+* [Order](#order-class)
 * [Lineitems](#lineitems-class)
-* [LineItem](#lineitem-class)
+* [Lineitem](#lineitem-class)
 
 ***
 
@@ -22,7 +22,7 @@ Classes:
 ## Orders Class
 * Product (type: IList\<Order\>)
 
-## Product Class
+## Order Class
 * ID (type: string)
 * OrderNumber (type: string)
 * UserID (type: string)
