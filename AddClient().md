@@ -4,6 +4,18 @@ If needed check the [Getting Started](https://github.com/hitmanpt/whmcs-api/wiki
 
 Jump to the [full example](https://github.com/hitmanpt/whmcs-api/wiki/AddClient()#full-example)
 
+***
+
+Function Prototype: `public int AddClient(AddClient clientInfo)`
+
+Input: AddClient Model
+
+Output: Newly created client id
+
+Exception: "An API Error has Ocurred" witch contains an inner exception with further explanation of the error
+
+***
+
 The add client is one of the functions that does not use all the parameters in the function call but reads a model and generates the NameValueCollection needed to make the call to the API
 
 Create a new variable of type AddClient `AddClient clientInfo = new AddClient();`<br />
