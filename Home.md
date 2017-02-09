@@ -15,6 +15,6 @@ Currently we support the following functions
 * [Get Clients Products](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsProducts%28%29)
 * [Get Orders](https://github.com/hitmanpt/whmcs-api/wiki/GetOrders%28%29)
 * [Get Transactions](https://github.com/hitmanpt/whmcs-api/wiki/GetTransactions%28%29)
-* Validate Login
+* [Validate Login](https://github.com/hitmanpt/whmcs-api/wiki/ValidateLogin%28%29)
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=A3JFH2WA6U9YU)
