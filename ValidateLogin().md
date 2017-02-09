@@ -25,11 +25,11 @@ If needed check the [Getting Started](https://github.com/hitmanpt/whmcs-api/wiki
 
 ## Function Details
 
-To call it just use `DomainWhoIs dwhi = _api.DomainWhoIs("example.com");`
+To call it just use `ValidateLogin.ValidateLogin login = _api.ValidateLogin("useremail@example.com", "plaintextpassword");`
 
-The DomainWhoIs model does not have it's own namespace!
+The GetClientDetails model is inside it's own namespace ([more info](https://github.com/hitmanpt/whmcs-api/wiki/Models-and-Enums#models))
 
-The result will be stored in dwhi variable with the result of the call (it should allways be success) the domain status and whois
+You can store the UserID and PasswordHash in the Session `Session["uid"]` and ``Session["upw"]`
 
 The status `dwhi.Status` it's the registration status: available or unavailable
 
