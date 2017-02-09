@@ -13,13 +13,13 @@ Classes:
 * TotalResults (type: string): The total number of results available
 * StartNumber (type: int): The starting number for the returned results
 * NumberReturned (type: int): The total number of results returned
-* Transactions(type: Orders): The Transactions returned matching the criteria passed
+* Transactions(type: Transactions): The Transactions returned matching the criteria passed
 
 ***
 
 ## Transactions Class
 
-* Transaction (type IList\<Transaction\>)
+* Transaction (type: IList\<Transaction\>)
 
 ***
 
