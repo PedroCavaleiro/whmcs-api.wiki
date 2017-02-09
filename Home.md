@@ -11,7 +11,7 @@ Currently we support the following functions
 * [Domain WhoIs](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoIs%28%29)
 * [Get Clients Details](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoIs%28%29)
 * [Get Clients Products](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsProducts%28%29)
-* [Get Invoices](https://github.com/hitmanpt/whmcs-api/wiki/ValidateLogin%28%29)
+* [Get Invoices](https://github.com/hitmanpt/whmcs-api/wiki/GetInvoices%28%29)
 * [Get Orders](https://github.com/hitmanpt/whmcs-api/wiki/GetOrders%28%29)
 * [Get Transactions](https://github.com/hitmanpt/whmcs-api/wiki/GetTransactions%28%29)
 * [Validate Login](https://github.com/hitmanpt/whmcs-api/wiki/ValidateLogin%28%29)
