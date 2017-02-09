@@ -23,3 +23,5 @@
 [[GetOrders()]]
 
 [[GetTransactions()]]
+
+[[ValidateLogin()]]
