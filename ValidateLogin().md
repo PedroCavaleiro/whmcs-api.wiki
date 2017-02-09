@@ -29,7 +29,7 @@ To call it just use `ValidateLogin.ValidateLogin login = _api.ValidateLogin("use
 
 The GetClientDetails model is inside it's own namespace ([more info](https://github.com/hitmanpt/whmcs-api/wiki/Models-and-Enums#models))
 
-You can store the UserID and PasswordHash in the Session `Session["uid"]` and ``Session["upw"]`
+You can store the UserID and PasswordHash in the Session `Session["uid"]` and `Session["upw"]`
 
 The status `dwhi.Status` it's the registration status: available or unavailable
 
