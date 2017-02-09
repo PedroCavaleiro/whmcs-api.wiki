@@ -31,10 +31,6 @@ The GetClientDetails model is inside it's own namespace ([more info](https://git
 
 You can store the UserID and PasswordHash in the Session `Session["uid"]` and `Session["upw"]`
 
-The status `dwhi.Status` it's the registration status: available or unavailable
-
-The whois `dwhi.WhoIs` is only returned if the domain is unavailable. The whois may or may not be an json string (when I tested it wasn't therefore there is no model built for it.
-
 View all details about [[ValidateLogin Model]]
 
 WHMCS API Reference: https://developers.whmcs.com/api-reference/validatelogin/
