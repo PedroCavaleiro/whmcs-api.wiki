@@ -20,10 +20,10 @@
 
 [[GetClientsProducts()]]
 
+[[GetInvoices()]]
+
 [[GetOrders()]]
 
 [[GetTransactions()]]
 
 [[ValidateLogin()]]
-
-[[GetInvoices()]]
