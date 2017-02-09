@@ -5,8 +5,6 @@ Classes:
 * [GetTransactions](#gettransactions-class)
 * [Transactions](#transactions-class)
 * [Transaction](#transaction-class)
-* [Lineitems](#lineitems-class)
-* [Lineitem](#lineitem-class)
 
 ***
 
