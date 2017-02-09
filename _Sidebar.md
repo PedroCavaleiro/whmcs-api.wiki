@@ -21,3 +21,5 @@
 [[GetClientsProducts()]]
 
 [[GetOrders()]]
+
+[[GetTransactions()]]
