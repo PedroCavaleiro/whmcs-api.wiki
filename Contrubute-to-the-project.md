@@ -1,0 +1,7 @@
+The API functions will apear as I need them on my project
+
+If you need one function that's not yet implemented we ask to send us the Json response of that function (all fields can random values as long they are the same type)
+
+Json example
+
+`{"result":"success","clientid":"1","serviceid":null,"pid":null,"domain":null,"totalresults":"1","startnumber":0,"numreturned":1,"products":{"product":[{"id":"1","clientid":"1","orderid":"1","pid":"1","regdate":"2015-02-01","name":"SomeName","translated_name":"UmNome","groupname":"SomeGroup","translated_groupname":"AlgumGrupoo","domain":"examole.com","dedicatedip":"0.0.0.0","serverid":"1","servername":"A Server Name","serverip":"0.0.0.0","serverhostname":"server.hostname.com","suspensionreason":"","firstpaymentamount":"00.00","recurringamount":"00.00","paymentmethod":"banktransfer","paymentmethodname":"TRF","billingcycle":"Annually","nextduedate":"2018-01-02","status":"Active","username":"PleskUser","password":"PleskPassword","subscriptionid":"","promoid":"0","overideautosuspend":"0","overidesuspenduntil":"0000-00-00","ns1":"","ns2":"","assignedips":"","notes":"","diskusage":"94","disklimit":"5120","bwusage":"32","bwlimit":"0","lastupdate":"2017-02-07 00:00:08","customfields":{"customfield":[]},"configoptions":{"configoption":[]}}]}}`
