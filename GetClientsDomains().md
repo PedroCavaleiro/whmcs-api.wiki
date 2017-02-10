@@ -53,7 +53,10 @@ namespace YourApp
        API _api = new API("username", "password", "accesskey", "url");
        
        GetClientsDomains.GetClientsDomains clientDomains = _api.GetClientsDomains(DomainID: 1);
-       Console.WriteLine("The Domain: {0} Registered in {1} expires at {2}", clientDomains.Domains.Domain.FristOrDefault().DomainName, clientDomains.Domains.Domain.FristOrDefault().RegistryDate, clientDomains.Domains.Domain.FristOrDefault().ExpiricyDate);
+       Console.WriteLine("The Domain: {0} Registered in {1} expires at {2}",
+           clientDomains.Domains.Domain.FristOrDefault().DomainName,
+           clientDomains.Domains.Domain.FristOrDefault().RegistryDate,
+           clientDomains.Domains.Domain.FristOrDefault().ExpiricyDate);
     }
   }
 }
