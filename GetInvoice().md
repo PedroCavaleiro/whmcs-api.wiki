@@ -22,7 +22,7 @@ Prototype: `public GetInvoice.GetInvoice GetInvoice(int InvoiceID)`
 
 ## Function Details
 
-To call it just use `GetInvoice.GetInvoice i = _api.GetInvoice();`
+To call it just use `GetInvoice.GetInvoice i = _api.GetInvoice(1);`
 
 The GetTransactions model is inside it's own namespace ([more info](https://github.com/hitmanpt/whmcs-api/wiki/Models-and-Enums#models))
 
@@ -46,7 +46,7 @@ namespace YourApp
     public void YourFunction()
     {
        API _api = new API("username", "password", "accesskey", "url");
-       GetInvoice.GetInvoice i = _api.GetInvoice();  
+       GetInvoice.GetInvoice i = _api.GetInvoice(1);  
        Console.WriteLine("UserID: {0} Invoice total: {1}", i.UserID, i.Total);
     }
   }
