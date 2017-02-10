@@ -9,8 +9,10 @@ All of the supported functions will be explained on this Wiki
 Currently we support the following functions
 * [Add Client](https://github.com/hitmanpt/whmcs-api/wiki/AddClient%28%29)
 * [Domain WhoIs](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoIs%28%29)
-* [Get Clients Details](https://github.com/hitmanpt/whmcs-api/wiki/DomainWhoIs%28%29)
+* [Get Clients Details](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsDetails%28%29)
+* [Get Clients Domains](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsDomains%28%29)
 * [Get Clients Products](https://github.com/hitmanpt/whmcs-api/wiki/GetClientsProducts%28%29)
+* [Get Invoice](https://github.com/hitmanpt/whmcs-api/wiki/GetInvoice%28%29)
 * [Get Invoices](https://github.com/hitmanpt/whmcs-api/wiki/GetInvoices%28%29)
 * [Get Orders](https://github.com/hitmanpt/whmcs-api/wiki/GetOrders%28%29)
 * [Get Transactions](https://github.com/hitmanpt/whmcs-api/wiki/GetTransactions%28%29)
