@@ -39,7 +39,7 @@ namespace YourApp
         { "password2", "PlainTextPassword" }
       };
       Call whmcs = new Call("WHMCS_USERNAME", "WHMCS_PASSWORD", "WHMCS_ACCESSKEY", "WHMCS_USERFRONTEEND_URL");
-      string result = whmcs.MakeCall();
+      string result = whmcs.MakeCall(requestData);
     }
   }
 }
