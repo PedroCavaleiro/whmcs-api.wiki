@@ -55,7 +55,7 @@ namespace YourApp
        API _api = new API("username", "password", "accesskey", "url");
        try
        {
-          GetClientsDetails.GetClientsDetails clientInfo = _api.ClientsDetails(1);
+          GetClientsDetails.GetClientsDetails clientInfo = _api.GetClientsDetails(1);
           Console.WriteLine("Firstname: {0} Email: {1}", clientInfo.Firstname, clientInfo.Email);
        }
        catch (Exception ex)
