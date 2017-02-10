@@ -18,6 +18,8 @@
 
 [[GetClientsDetails()]]
 
+[[GetClientsDomains()]]
+
 [[GetClientsProducts()]]
 
 [[GetInvoices()]]
