@@ -22,6 +22,8 @@
 
 [[GetClientsProducts()]]
 
+[[GetInvoice()]]
+
 [[GetInvoices()]]
 
 [[GetOrders()]]
