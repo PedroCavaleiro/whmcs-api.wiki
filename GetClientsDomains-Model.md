@@ -3,8 +3,8 @@ Namespace: `WHMCS_API.GetClientsDomains`
 
 Classes:
 * [GetClientsDomains](#getclientsdomains-class)
-* [Domains](#client-class)
-* [Domain](#stats)
+* [Domains](#domains-class)
+* [Domain](#domain-class)
 
 ***
 
