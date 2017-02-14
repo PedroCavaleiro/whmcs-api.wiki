@@ -24,7 +24,7 @@ Classes:
 
 ***
 
-## Domain
+## Domain Class
 * ID (type: string)
 * UserID (type: string)
 * OrderID (type: string)
