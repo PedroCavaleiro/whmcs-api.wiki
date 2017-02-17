@@ -30,4 +30,8 @@
 
 [[GetTransactions()]]
 
+[[ModuleChangePassword()]]
+
+[[ModuleCustomCommand()]]
+
 [[ValidateLogin()]]
